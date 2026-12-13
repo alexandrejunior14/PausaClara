@@ -1,0 +1,110 @@
+<!doctype html>
+<html lang="pt-BR">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="theme-color" content="#e9e2d0">
+  <meta name="description" content="Pausa Clara — perguntas guiadas, eixos de tendência e mapa neural.">
+  <title>Pausa Clara</title>
+  <link rel="icon" type="image/svg+xml" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 64 64'%3E%3Crect width='64' height='64' rx='16' fill='%233e6654'/%3E%3Cg fill='%23e9e2d0'%3E%3Crect x='17' y='24' width='7' height='16' rx='3.5' opacity='.65'/%3E%3Crect x='28.5' y='17' width='7' height='30' rx='3.5'/%3E%3Crect x='40' y='22' width='7' height='20' rx='3.5' opacity='.8'/%3E%3C/g%3E%3C/svg%3E">
+  <link rel="stylesheet" href="css/base.css">
+  <link rel="stylesheet" href="css/telas.css">
+  <link rel="stylesheet" href="css/mapa.css">
+  <link rel="stylesheet" href="css/layout.css">
+  <link rel="stylesheet" href="css/extras.css">
+  <link rel="stylesheet" href="css/capa.css">
+  <script type="module" src="js/main.js"></script>
+</head>
+<body>
+  <div class="app-shell">
+    <header class="topbar">
+      <a class="brand" href="#/inicio" aria-label="Pausa Clara">
+        <span class="brand-mark" aria-hidden="true"><span></span><span></span><span></span></span>
+        <span class="brand-name">pausa<span>clara</span></span>
+      </a>
+
+      <nav class="topnav" aria-label="Seções da página inicial">
+        <button class="topnav-link" type="button" data-secao="como-funciona">Como funciona</button>
+        <button class="topnav-link" type="button" data-secao="eixos">Os 10 eixos</button>
+        <button class="topnav-link" type="button" data-secao="temas">Mapa neural</button>
+        <button class="topnav-link" type="button" data-secao="faq">Perguntas frequentes</button>
+      </nav>
+
+      <div class="topbar-right">
+        <span class="save-indicator">
+          <span class="save-dot" aria-hidden="true"></span>
+          <span id="save-label">Salvo neste navegador</span>
+        </span>
+        <button class="text-button" id="theme-toggle" type="button" aria-pressed="false">Modo escuro</button>
+        <button class="text-button" id="top-home-button" type="button" data-ir="#/inicio">← Voltar ao início</button>
+        <button class="btn-primary topbar-cta" type="button" data-ir="#/perguntas">Começar →</button>
+      </div>
+    </header>
+
+    <div class="landing" id="capa"></div>
+
+    <main class="layout" id="conteudo">
+      <section class="primary-column" aria-live="polite" aria-atomic="false">
+
+        <div class="progress-header" id="progress-header" style="display:none;">
+          <div class="progress-meta">
+            <span id="progress-step-text">Afirmação 1</span>
+            <span id="progress-percent-text">0% concluído</span>
+          </div>
+          <div class="progress-track" aria-label="Progresso das perguntas">
+            <div class="progress-fill" id="progress-fill"></div>
+          </div>
+        </div>
+
+        <article class="reflection-card" id="reflection-card">
+          <div id="node-content">
+            <p>Carregando...</p>
+          </div>
+
+          <div class="card-footer" id="card-footer" style="display:none;">
+            <button class="back-button" id="back-button" type="button" disabled>
+              <span aria-hidden="true">←</span> Afirmação anterior
+            </button>
+            <button class="text-button" id="restart-button" type="button">Recomeçar rodada</button>
+          </div>
+        </article>
+
+        <p class="local-note">
+          <span class="lock-symbol" aria-hidden="true">⌑</span>
+          Suas respostas ficam salvas neste navegador. Este espaço é educativo e reflexivo — não faz diagnóstico médico ou psicológico.
+        </p>
+      </section>
+
+      <aside class="side-column" id="side-column" aria-label="Explicação da área">
+        <div id="side-nav"></div>
+        <div class="aside-card aside-plain" id="context-card">
+          <div class="aside-icon" aria-hidden="true">◎</div>
+          <div>
+            <h2 id="context-card-title">Como funciona</h2>
+            <p id="context-card-body">
+              Responda a afirmações simples sobre o seu dia para ver tendências ou abra o Mapa neural para ler temas, livros e frases.
+            </p>
+          </div>
+        </div>
+
+        <div class="aside-card aside-plain aside-apoio">
+          <div class="aside-icon" aria-hidden="true">♡</div>
+          <div>
+            <h2>Precisa de apoio agora?</h2>
+            <p>
+              <a href="tel:188"><strong>188</strong></a> CVV, 24h, gratuito.<br>
+              <a href="tel:192"><strong>192</strong></a> SAMU, em risco imediato.
+            </p>
+          </div>
+        </div>
+      </aside>
+    </main>
+
+    <footer class="site-footer" id="rodape"></footer>
+  </div>
+
+  <noscript>
+    <div class="noscript-message">Ative o JavaScript para usar o Pausa Clara.</div>
+  </noscript>
+</body>
+</html>

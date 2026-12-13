@@ -1,0 +1,280 @@
+{
+  "estudiosos": {
+    "Aaron T. Beck": {
+      "arquivo": "aaron-t-beck.jpg",
+      "pagina": "https://en.wikipedia.org/wiki/Aaron_Beck",
+      "fonte": "Wikipédia"
+    },
+    "Robert L. Leahy": {
+      "arquivo": "robert-l-leahy.jpg",
+      "pagina": "https://en.wikipedia.org/wiki/Robert_L._Leahy",
+      "fonte": "Wikipédia"
+    },
+    "Judson Brewer": {
+      "arquivo": "judson-brewer.jpg",
+      "pagina": "https://en.wikipedia.org/wiki/Judson_A._Brewer",
+      "fonte": "Wikipédia"
+    },
+    "Robert Sapolsky": {
+      "arquivo": "robert-sapolsky.jpg",
+      "pagina": "https://en.wikipedia.org/wiki/Robert_Sapolsky",
+      "fonte": "Wikipédia"
+    },
+    "Andrew Solomon": {
+      "arquivo": "andrew-solomon.jpg",
+      "pagina": "https://en.wikipedia.org/wiki/Andrew_Solomon",
+      "fonte": "Wikipédia"
+    },
+    "Daniel Kahneman": {
+      "arquivo": "daniel-kahneman.jpg",
+      "pagina": "https://en.wikipedia.org/wiki/Daniel_Kahneman",
+      "fonte": "Wikipédia"
+    },
+    "Greg McKeown": {
+      "arquivo": "greg-mckeown.jpg",
+      "pagina": "https://commons.wikimedia.org/wiki/File:2014_Greg_McKeown.jpg",
+      "fonte": "Wikimedia Commons"
+    },
+    "James Clear": {
+      "arquivo": "james-clear.jpg",
+      "pagina": "https://en.wikipedia.org/wiki/James_Clear",
+      "fonte": "Wikipédia"
+    },
+    "BJ Fogg": {
+      "arquivo": "bj-fogg.jpg",
+      "pagina": "https://en.wikipedia.org/wiki/B._J._Fogg",
+      "fonte": "Wikipédia"
+    },
+    "Mihaly Csikszentmihalyi": {
+      "arquivo": "mihaly-csikszentmihalyi.jpg",
+      "pagina": "https://en.wikipedia.org/wiki/Mihaly_Csikszentmihalyi",
+      "fonte": "Wikipédia"
+    },
+    "Amishi Jha": {
+      "arquivo": "amishi-jha.jpg",
+      "pagina": "https://en.wikipedia.org/wiki/Amishi_Jha",
+      "fonte": "Wikipédia"
+    },
+    "Shoshana Zuboff": {
+      "arquivo": "shoshana-zuboff.jpg",
+      "pagina": "https://en.wikipedia.org/wiki/Shoshana_Zuboff",
+      "fonte": "Wikipédia"
+    },
+    "Jonathan Haidt": {
+      "arquivo": "jonathan-haidt.jpg",
+      "pagina": "https://en.wikipedia.org/wiki/Jonathan_Haidt",
+      "fonte": "Wikipédia"
+    },
+    "Christina Maslach": {
+      "arquivo": "christina-maslach.jpg",
+      "pagina": "https://en.wikipedia.org/wiki/Christina_Maslach",
+      "fonte": "Wikipédia"
+    },
+    "Vivek H. Murthy": {
+      "arquivo": "vivek-h-murthy.jpg",
+      "pagina": "https://en.wikipedia.org/wiki/Vivek_Murthy",
+      "fonte": "Wikipédia"
+    },
+    "Irvin Yalom": {
+      "arquivo": "irvin-yalom.jpg",
+      "pagina": "https://en.wikipedia.org/wiki/Irvin_D._Yalom",
+      "fonte": "Wikipédia"
+    },
+    "Nicholas Carr": {
+      "arquivo": "nicholas-carr.jpg",
+      "pagina": "https://commons.wikimedia.org/wiki/File:Nicholas_Carr_at_the_Telecosm_Conference_in_2008.jpg",
+      "fonte": "Wikimedia Commons"
+    },
+    "John T. Cacioppo": {
+      "arquivo": "john-t-cacioppo.jpg",
+      "pagina": "https://en.wikipedia.org/wiki/John_T._Cacioppo",
+      "fonte": "Wikipédia"
+    },
+    "Carol S. Dweck": {
+      "arquivo": "carol-s-dweck.jpg",
+      "pagina": "https://en.wikipedia.org/wiki/Carol_Dweck",
+      "fonte": "Wikipédia"
+    },
+    "Brené Brown": {
+      "arquivo": "brene-brown.jpg",
+      "pagina": "https://en.wikipedia.org/wiki/Bren%C3%A9_Brown",
+      "fonte": "Wikipédia"
+    },
+    "Viktor E. Frankl": {
+      "arquivo": "viktor-e-frankl.jpg",
+      "pagina": "https://en.wikipedia.org/wiki/Viktor_Frankl",
+      "fonte": "Wikipédia"
+    },
+    "Daniel H. Pink": {
+      "arquivo": "daniel-h-pink.jpg",
+      "pagina": "https://en.wikipedia.org/wiki/Daniel_H._Pink",
+      "fonte": "Wikipédia"
+    },
+    "William Damon": {
+      "arquivo": "william-damon.jpg",
+      "pagina": "https://en.wikipedia.org/wiki/William_Damon",
+      "fonte": "Wikipédia"
+    },
+    "Cal Newport": {
+      "arquivo": "cal-newport.jpg",
+      "pagina": "https://english.elpais.com/lifestyle/2024-07-06/cal-newport-the-man-who-never-procrastinates.html",
+      "fonte": "EL PAÍS"
+    },
+    "Timothy A. Pychyl": {
+      "arquivo": "timothy-a-pychyl.jpg",
+      "pagina": "https://www.procrastination.ca/what-we-do/",
+      "fonte": "Procrastination"
+    },
+    "Michael P. Leiter": {
+      "arquivo": "michael-p-leiter.jpg",
+      "pagina": "https://www.onthemovepartnership.ca/people/co-investigators/michael-leiter/",
+      "fonte": "On the Move Partnership"
+    },
+    "Emily Nagoski": {
+      "arquivo": "emily-nagoski.jpg",
+      "pagina": "https://www.penguinrandomhouse.com/authors/2184282/emily-nagoski-phd/",
+      "fonte": "Penguin Random House"
+    },
+    "Kristin Neff": {
+      "arquivo": "kristin-neff.jpg",
+      "pagina": "https://www.spiritrock.org/teachers/kristin-neff",
+      "fonte": "Spirit Rock Meditation Center"
+    }
+  },
+  "livros": {
+    "Solving the Procrastination Puzzle": {
+      "arquivo": "solving-the-procrastination-puzzle.jpg"
+    },
+    "Peak Mind": {
+      "arquivo": "peak-mind.jpg"
+    },
+    "Together": {
+      "arquivo": "together.jpg"
+    },
+    "Mindset": {
+      "arquivo": "mindset.jpg"
+    },
+    "Burnout": {
+      "arquivo": "burnout.jpg"
+    },
+    "Anxiety Disorders and Phobias": {
+      "arquivo": "vencendo-a-ansiedade.jpg"
+    },
+    "The Worry Cure": {
+      "arquivo": "livre-da-ansiedade.jpg"
+    },
+    "Unwinding Anxiety": {
+      "arquivo": "desarmando-a-ansiedade.jpg"
+    },
+    "The Noonday Demon": {
+      "arquivo": "o-demonio-do-meio-dia.jpg"
+    },
+    "Behave": {
+      "arquivo": "comporte-se.jpg"
+    },
+    "Cognitive Therapy of Depression": {
+      "arquivo": "terapia-cognitiva-da-depressao.jpg"
+    },
+    "Essentialism": {
+      "arquivo": "essencialismo.jpg"
+    },
+    "Thinking, Fast and Slow": {
+      "arquivo": "rapido-e-devagar.jpg"
+    },
+    "Effortless": {
+      "arquivo": "sem-esforco.jpg"
+    },
+    "Atomic Habits": {
+      "arquivo": "habitos-atomicos.jpg"
+    },
+    "Mini Habits": {
+      "arquivo": "minihabitos.jpg"
+    },
+    "Deep Work": {
+      "arquivo": "trabalho-focado.jpg"
+    },
+    "Flow": {
+      "arquivo": "fluir-flow.jpg"
+    },
+    "The Age of Surveillance Capitalism": {
+      "arquivo": "a-era-do-capitalismo-de-vigilancia.jpg"
+    },
+    "The Anxious Generation": {
+      "arquivo": "a-geracao-ansiosa.jpg"
+    },
+    "The Shallows": {
+      "arquivo": "a-superficialidade.jpg"
+    },
+    "The Schopenhauer Cure": {
+      "arquivo": "a-cura-de-schopenhauer.jpg"
+    },
+    "Loneliness": {
+      "arquivo": "solidao-humana.jpg"
+    },
+    "The Gifts of Imperfection": {
+      "arquivo": "a-coragem-de-ser-imperfeito.jpg"
+    },
+    "Self-Compassion": {
+      "arquivo": "autocompaixao.jpg"
+    },
+    "Man's Search for Meaning": {
+      "arquivo": "em-busca-de-sentido.jpg"
+    },
+    "Drive": {
+      "arquivo": "motivacao-3-0.jpg"
+    },
+    "The Path to Purpose": {
+      "arquivo": "o-que-e-o-proposito-de-vida.jpg"
+    },
+    "The Burnout Challenge": {
+      "arquivo": "the-burnout-challenge.jpg"
+    }
+  },
+  "filmes": {
+    "Divertida Mente": {
+      "arquivo": "divertida-mente.jpg"
+    },
+    "Divertida Mente 2": {
+      "arquivo": "divertida-mente-2.jpg"
+    },
+    "O Diabo Veste Prada": {
+      "arquivo": "o-diabo-veste-prada.jpg"
+    },
+    "A Vida Secreta de Walter Mitty": {
+      "arquivo": "a-vida-secreta-de-walter-mitty.jpg"
+    },
+    "Whiplash: Em Busca da Perfeição": {
+      "arquivo": "whiplash-em-busca-da-perfeicao.jpg"
+    },
+    "Tempos Modernos": {
+      "arquivo": "tempos-modernos.jpg"
+    },
+    "Como Enlouquecer Seu Chefe": {
+      "arquivo": "como-enlouquecer-seu-chefe.jpg"
+    },
+    "Náufrago": {
+      "arquivo": "naufrago.jpg"
+    },
+    "Soul": {
+      "arquivo": "soul.jpg"
+    },
+    "Ikiru": {
+      "arquivo": "ikiru.jpg"
+    },
+    "Adaptação": {
+      "arquivo": "adaptacao.jpg"
+    },
+    "O Dilema das Redes": {
+      "arquivo": "o-dilema-das-redes.jpg"
+    },
+    "Ela": {
+      "arquivo": "ela.jpg"
+    },
+    "Gênio Indomável": {
+      "arquivo": "genio-indomavel.jpg"
+    },
+    "Extraordinário": {
+      "arquivo": "extraordinario.jpg"
+    }
+  }
+}
