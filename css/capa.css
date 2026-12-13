@@ -1,0 +1,580 @@
+/* Página inicial (capa) e rodapé escuro. Estrutura inspirada no 12 Axes. */
+
+:root {
+  --acento: #8f3b2c;
+  --escuro: #142b24;
+  --rodape: #101915;
+}
+
+body.dark-mode {
+  --acento: #e08a72;
+}
+
+/* ---------- Mostrar/ocultar conforme a tela ---------- */
+.landing { display: none; }
+body.na-capa .landing { display: block; }
+body.na-capa .layout { display: none; }
+body.na-capa { overflow-x: clip; } /* garantia: a página inicial nunca rola para os lados */
+body:not(.na-capa) .topnav,
+body:not(.na-capa) .topbar-cta { display: none; }
+body.na-capa .save-indicator,
+body.na-capa #top-home-button { display: none; }
+
+/* ---------- Topo ---------- */
+.topbar {
+  position: sticky;
+  top: 0;
+  z-index: 30;
+  background: var(--paper);
+  box-shadow: 0 0 0 100vmax var(--paper);
+  clip-path: inset(0 -100vmax);
+}
+
+.topnav {
+  display: flex;
+  gap: 26px;
+}
+
+.topnav-link {
+  padding: 6px 0;
+  border: 0;
+  background: transparent;
+  color: var(--ink);
+  font-size: 15.5px;
+  font-weight: 500;
+  cursor: pointer;
+}
+
+.topnav-link:hover {
+  color: var(--green);
+  text-decoration: underline;
+  text-underline-offset: 6px;
+}
+
+.topbar-cta {
+  padding: 11px 20px;
+  border-radius: 999px;
+}
+
+/* ---------- Estrutura comum ---------- */
+.capa-bloco {
+  width: 100%;
+}
+
+.capa-secao {
+  padding: 80px 0 8px;
+  scroll-margin-top: 90px;
+}
+
+.capa-h2 {
+  margin: 0 0 14px;
+  font-size: clamp(30px, 4vw, 48px);
+  line-height: 1.1;
+  font-weight: 800;
+  letter-spacing: -.02em;
+}
+
+.capa-sublead {
+  max-width: 62ch;
+  margin: 0 0 40px;
+  font-size: 18px;
+  line-height: 1.7;
+  color: #cfd8cb;
+}
+
+.capa-sublead-claro {
+  color: var(--muted);
+}
+
+/* ---------- Hero ---------- */
+.capa-hero {
+  display: grid;
+  grid-template-columns: minmax(0, 1.05fr) minmax(0, .95fr);
+  gap: 56px;
+  align-items: center;
+  padding: 64px 0 84px;
+}
+
+.capa-titulo {
+  margin: 0 0 24px;
+  font-size: clamp(40px, 5.4vw, 72px);
+  line-height: 1.04;
+  font-weight: 800;
+  letter-spacing: -.03em;
+}
+
+.acento {
+  color: var(--acento);
+}
+
+.capa-lead {
+  max-width: 52ch;
+  margin: 0 0 30px;
+  font-size: 18px;
+  line-height: 1.7;
+  color: var(--muted);
+}
+
+.btn-grande {
+  cursor: pointer;
+  padding: 16px 28px;
+  border: 2px solid var(--escuro);
+  border-radius: 999px;
+  background: var(--escuro);
+  color: #f1f3ea;
+  font-size: 16.5px;
+  font-weight: 700;
+}
+
+body.dark-mode .btn-grande {
+  border-color: var(--green);
+  background: var(--green);
+  color: #0f1512;
+}
+
+.btn-grande:hover {
+  transform: translateY(-1px);
+}
+
+.btn-grande.btn-contorno,
+body.dark-mode .btn-grande.btn-contorno {
+  background: transparent;
+  color: var(--ink);
+  border-color: var(--ink);
+}
+
+.capa-tags {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 8px 22px;
+  margin: 22px 0 0;
+  padding: 0;
+  list-style: none;
+  font-size: 14.5px;
+  color: var(--muted);
+}
+
+.capa-tags li::before {
+  content: "";
+  display: inline-block;
+  width: 6px;
+  height: 6px;
+  margin-right: 8px;
+  border-radius: 50%;
+  background: var(--ink);
+  vertical-align: middle;
+}
+
+/* ---------- Cartão de exemplo ---------- */
+.exemplo-rotulo {
+  display: flex;
+  align-items: center;
+  gap: 8px;
+  margin: 0 0 18px 8%;
+  font-size: 11.5px;
+  font-weight: 700;
+  letter-spacing: .14em;
+  color: var(--muted);
+}
+
+.exemplo-rotulo span {
+  width: 6px;
+  height: 6px;
+  border-radius: 50%;
+  background: var(--green);
+}
+
+.exemplo-pilha {
+  position: relative;
+  width: min(370px, 86%);
+  margin: 0 auto;
+  aspect-ratio: 370 / 590;
+}
+
+.ex-carta {
+  position: absolute;
+  inset: 0;
+  border-radius: 22px;
+  box-shadow: 0 24px 50px rgba(20, 43, 36, .22);
+}
+
+.ex-fundo-1 {
+  background: var(--acento);
+  transform: translateX(-34px) rotate(-6deg);
+}
+
+.ex-fundo-2 {
+  background: #c4953f;
+  transform: translateX(34px) rotate(5deg);
+}
+
+.ex-principal {
+  display: flex;
+  flex-direction: column;
+  padding: 22px 20px 16px;
+  background: var(--escuro);
+  color: #eef1e6;
+}
+
+.ex-topo {
+  display: flex;
+  align-items: center;
+  gap: 10px;
+  font-size: 13px;
+}
+
+.ex-topo b { font-size: 17px; }
+.ex-topo b span { font-weight: 500; }
+.ex-topo i { flex: 1; height: 1px; background: rgba(238, 241, 230, .25); }
+.ex-topo em { font-style: normal; font-size: 10px; font-weight: 700; letter-spacing: .12em; opacity: .8; }
+
+.ex-kicker {
+  margin: 20px 0 4px;
+  font-size: 10.5px;
+  font-weight: 700;
+  letter-spacing: .14em;
+  color: #9cc4b0;
+}
+
+.ex-titulo {
+  margin: 0 0 16px;
+  font-size: 24px;
+  line-height: 1.15;
+  font-weight: 800;
+}
+
+.ex-painel {
+  padding: 14px;
+  border-radius: 12px;
+  background: rgba(255, 255, 255, .07);
+}
+
+.ex-painel + .ex-painel {
+  margin-top: 12px;
+}
+
+.ex-painel-titulo {
+  margin: 0 0 10px;
+  font-size: 9.5px;
+  font-weight: 700;
+  letter-spacing: .14em;
+  color: #9cc4b0;
+}
+
+.ex-linha {
+  display: grid;
+  grid-template-columns: 1fr 70px 38px;
+  align-items: center;
+  gap: 8px;
+  margin-bottom: 9px;
+  font-size: 11.5px;
+}
+
+.ex-barra {
+  height: 4px;
+  border-radius: 4px;
+  background: rgba(255, 255, 255, .18);
+  overflow: hidden;
+}
+
+.ex-barra i {
+  display: block;
+  height: 100%;
+  background: #e0b560;
+}
+
+.ex-pct {
+  text-align: right;
+  font-weight: 700;
+  color: #e0b560;
+}
+
+.ex-temas span {
+  display: inline-block;
+  margin: 0 6px 6px 0;
+  padding: 5px 10px;
+  border-radius: 999px;
+  background: rgba(255, 255, 255, .12);
+  font-size: 11.5px;
+  font-weight: 600;
+}
+
+.ex-rodape {
+  margin: auto 0 0;
+  padding-top: 12px;
+  font-size: 9.5px;
+  font-weight: 700;
+  letter-spacing: .14em;
+  color: rgba(238, 241, 230, .6);
+}
+
+/* ---------- Como funciona (faixa escura) ---------- */
+.capa-escura {
+  padding: 84px 0 92px;
+  background: var(--escuro);
+  box-shadow: 0 0 0 100vmax var(--escuro);
+  clip-path: inset(0 -100vmax);
+  color: #eef1e6;
+  scroll-margin-top: 80px;
+}
+
+.capa-escura .capa-h2 {
+  max-width: 18ch;
+}
+
+.passos {
+  display: grid;
+  grid-template-columns: repeat(3, 1fr);
+  gap: 40px;
+}
+
+.passos article {
+  padding-top: 26px;
+  border-top: 2px solid rgba(238, 241, 230, .18);
+}
+
+.passos span {
+  font-size: 14px;
+  font-weight: 700;
+  color: #f0a58f;
+}
+
+.passos h3 {
+  margin: 14px 0 10px;
+  font-size: 24px;
+  font-weight: 800;
+}
+
+.passos p {
+  margin: 0;
+  font-size: 16px;
+  line-height: 1.7;
+  color: #cfd8cb;
+}
+
+/* ---------- Eixos ---------- */
+.eixos-grid {
+  display: grid;
+  grid-template-columns: repeat(2, 1fr);
+  gap: 16px;
+}
+
+.eixo-card {
+  display: flex;
+  flex-direction: column;
+  gap: 10px;
+  padding: 22px;
+  border: 1px solid var(--line);
+  border-radius: 16px;
+  background: var(--card);
+}
+
+.eixo-card h3 {
+  margin: 0;
+  font-size: 22px;
+  font-weight: 800;
+}
+
+.eixo-num {
+  margin-right: 6px;
+  font-size: 14px;
+  color: var(--acento);
+}
+
+.eixo-polos {
+  margin: 0;
+  font-size: 14px;
+  font-weight: 700;
+  color: var(--green-deep);
+}
+
+.eixo-polos i {
+  font-style: normal;
+  color: var(--muted);
+}
+
+.eixo-desc {
+  margin: 0;
+  font-size: 15.5px;
+  line-height: 1.65;
+  color: var(--muted);
+}
+
+.eixo-card .text-button {
+  align-self: flex-start;
+  margin-top: auto;
+  padding: 0;
+}
+
+/* ---------- Temas ---------- */
+.temas-grid {
+  display: grid;
+  grid-template-columns: repeat(auto-fill, minmax(210px, 1fr));
+  gap: 14px;
+  margin-bottom: 28px;
+}
+
+.tema-card {
+  display: flex;
+  flex-direction: column;
+  align-items: flex-start;
+  gap: 6px;
+  padding: 18px 20px;
+  border: 1px solid var(--line);
+  border-radius: 14px;
+  background: var(--card);
+  color: var(--ink);
+  text-align: left;
+  cursor: pointer;
+  transition: border-color .16s ease, transform .16s ease;
+}
+
+.tema-card:hover {
+  border-color: var(--green);
+  transform: translateY(-2px);
+}
+
+.tema-card strong {
+  font-size: 18px;
+}
+
+.tema-cat {
+  font-size: 11.5px;
+  font-weight: 700;
+  letter-spacing: .08em;
+  text-transform: uppercase;
+  color: var(--muted);
+}
+
+.tema-selo {
+  padding: 3px 9px;
+  border-radius: 999px;
+  background: var(--green-pale);
+  font-size: 12px;
+  font-style: normal;
+  font-weight: 700;
+  color: var(--green-deep);
+}
+
+/* ---------- FAQ ---------- */
+.capa-faq {
+  display: grid;
+  grid-template-columns: minmax(0, .8fr) minmax(0, 1.2fr);
+  gap: 56px;
+  padding: 96px 0 96px;
+  scroll-margin-top: 90px;
+}
+
+.faq-lista {
+  border-top: 1px solid var(--ink);
+}
+
+.faq-item {
+  border-bottom: 1px solid var(--line);
+}
+
+.faq-item summary {
+  position: relative;
+  padding: 20px 48px 20px 0;
+  font-size: 18px;
+  font-weight: 700;
+  list-style: none;
+  cursor: pointer;
+}
+
+.faq-item summary::-webkit-details-marker { display: none; }
+
+.faq-item summary::after {
+  content: "+";
+  position: absolute;
+  right: 0;
+  top: 50%;
+  width: 28px;
+  height: 28px;
+  margin-top: -14px;
+  border-radius: 50%;
+  background: var(--paper);
+  text-align: center;
+  line-height: 28px;
+  font-size: 18px;
+}
+
+.faq-item[open] summary::after {
+  content: "−";
+}
+
+.faq-item p {
+  margin: 0 0 20px;
+  max-width: 62ch;
+  font-size: 16.5px;
+  line-height: 1.75;
+  color: var(--muted);
+}
+
+/* ---------- Rodapé escuro ---------- */
+.site-footer {
+  margin-top: 0;
+  padding: 52px 0 56px;
+  border-top: 0;
+  background: var(--rodape);
+  box-shadow: 0 0 0 100vmax var(--rodape);
+  clip-path: inset(0 -100vmax);
+  color: #aab5a9;
+}
+
+.site-footer .footer-brand,
+.site-footer .footer-link-btn {
+  color: #eef1e6;
+}
+
+.site-footer .footer-col h3 {
+  color: #8f9c90;
+}
+
+.site-footer .footer-link-btn:hover {
+  color: #f0a58f;
+}
+
+/* ---------- Responsivo ---------- */
+@media (max-width: 980px) {
+  .topnav { display: none; }
+
+  .capa-hero,
+  .capa-faq {
+    grid-template-columns: 1fr;
+    gap: 40px;
+  }
+
+  .passos {
+    grid-template-columns: 1fr 1fr;
+  }
+}
+
+@media (max-width: 640px) {
+  .passos,
+  .eixos-grid {
+    grid-template-columns: 1fr;
+  }
+
+  .capa-hero { padding-top: 36px; }
+  .btn-grande { width: 100%; }
+
+  /* Os cartões decorativos atrás do exemplo não podem passar da largura da tela. */
+  .ex-fundo-1 { transform: translateX(-10px) rotate(-5deg); }
+  .ex-fundo-2 { transform: translateX(10px) rotate(4deg); }
+}
+
+/* ---------- Modo escuro: faixas e rodapé com cor própria ---------- */
+body.dark-mode {
+  --escuro: #1c3b30;
+  --rodape: #243f34;
+}
+
+body.dark-mode .capa-escura {
+  border-top: 1px solid #2e5244;
+  border-bottom: 1px solid #2e5244;
+}
+
+body.dark-mode .site-footer {
+  border-top: 1px solid #3a5f50;
+}
